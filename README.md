@@ -48,7 +48,7 @@ Azure · APIs · Workflows
 </p>
 <img src="./assets/cat-meme-wave-emoji.gif" width="150" alt="Waving cat" />
 </td>
-```
+
 </tr>
 </table>
 
