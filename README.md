@@ -34,7 +34,7 @@ Python · SQL · ML · Analytics
 Azure · APIs · Workflows
 
 </td>
-```html
+
 <td width="50%" align="center" valign="top">
 
 <h3>Technologies </h3>
