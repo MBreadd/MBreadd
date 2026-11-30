@@ -13,8 +13,6 @@
   <a href="https://github.com/MBreadd">GitHub</a>
 </p>
 
----
-
 <h3 align="center">🎯 Focus & 🛠️ Tech Stack</h3>
 
 <table align="center">
